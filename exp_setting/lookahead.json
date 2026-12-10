@@ -1,0 +1,23 @@
+{
+    "qasm_list": ["benchmark/hpca/bv_n14_transpiled.qasm"],
+    "zac_setting": [
+        {
+            "arch_spec": "hardware_spec/full_architecture.json",
+            "dependency": true,
+            "dir": "result/lookahead/",
+            "routing_strategy": "maximalis_sort",
+            "scheduling": "asap",
+            "trivial_placement": true,
+            "dynamic_placement": true,
+            "use_window": true,
+            "window_size": 1000,
+            "reuse": true,
+            "reuse_policy": "lookahead",
+            "reuse_options": {"beam": 8, "k": 5, "zone_move": true, "hold": 1, "crosstalk": true},
+            "rydberg_barrier": true,
+            "use_verifier": true
+        }
+    ],
+    "simulation": true,
+    "animation": false
+}

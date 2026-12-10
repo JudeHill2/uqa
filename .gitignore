@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# generated or downloaded
+result/lookahead/
+reproduction_run/result/
+reproduction_run/logs/
+evaluation_final/logs/
+evaluation_zap/external/
+
+# notes, plans and interim reports
+/log.md
+/my_notes.txt
+/PLAN*.md
+/UQA_project_proposal.md
+/design_explanations/
+/reports/
+/evaluation*/**/*.md
+/reproduction_run/README.md
+
+# early experiments; run_all.sh needs one sweep as its regression reference
+/evaluation/*
+!/evaluation/beam_sweep/
+/evaluation/beam_sweep/*
+!/evaluation/beam_sweep/2026-11-19_full_1aod_dynamic.json
+/scripts/candidate_diversity.py
+/scripts/decision_report.py
+/scripts/stage_trace.py
+/scripts/time_beam_step.py
+
+# superseded results
+/evaluation_ftqc/results/
+/evaluation_zap/results/zap_comparison*
+/evaluation_zap/results/zone_reentry*

@@ -1,6 +1,7 @@
 import time
 from zac.placer.saplacer import SAPlacer
 from zac.placer.vmplacer import VertexMatchingPlacer
+from zac.reuse import POLICIES as REUSE_POLICIES
 from copy import deepcopy
 from random import shuffle, seed
 # from memory_profiler import profile
@@ -99,7 +100,19 @@ class Placer_mixin:
         generate qubit initial layout
         """
         t_p = time.time()
-        intermediate_placer = VertexMatchingPlacer(deepcopy(self.qubit_mapping[0]))
+        intermediate_placer = VertexMatchingPlacer(deepcopy(self.qubit_mapping[0]), reuse_policy=REUSE_POLICIES[self.reuse_policy])
+        intermediate_placer.reuse_options = self.reuse_options
+        intermediate_placer.circuit_name = self.result_json["name"] or "circuit"
+        # used by the beam search's cost function
+        intermediate_placer.beam_settings = {
+            "routing_strategy": self.routing_strategy, "use_window": self.use_window,
+            "window_size": getattr(self, "window_size", None),
+            "n_aod": len(self.architecture.dict_AOD),
+            "list_1q_gate": self.gate_1q_scheduling, "time_1q_extra": self.common_1q,
+            "n_qubit": len(self.qubit_mapping[0]),
+            "arch_spec_path": self.result_json["architecture_spec_path"],
+            "rydberg_barrier": getattr(self, "rydberg_barrier", False),
+        }
         # print("self.reuse_qubit")
         # print(self.reuse_qubit)
         intermediate_placer.run(self.architecture, self.qubit_mapping, self.gate_scheduling, self.dynamic_placement, self.reuse_qubit)

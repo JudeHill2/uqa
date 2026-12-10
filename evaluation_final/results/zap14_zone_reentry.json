@@ -1,0 +1,1533 @@
+[
+ {
+  "circuit": "adder_n4",
+  "zap": {
+   "stages": 6,
+   "transfers": 31,
+   "phases": [
+    8,
+    23,
+    0
+   ],
+   "intervals": {
+    "stay 1": 9,
+    "stay >=2": 0,
+    "zone-move 1": 5,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "zac": {
+   "stages": 6,
+   "transfers": 40,
+   "phases": [
+    8,
+    28,
+    4
+   ],
+   "intervals": {
+    "stay 1": 10,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 4,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 6,
+   "transfers": 40,
+   "phases": [
+    8,
+    28,
+    4
+   ],
+   "intervals": {
+    "stay 1": 10,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 4,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 6,
+   "transfers": 36,
+   "phases": [
+    8,
+    24,
+    4
+   ],
+   "intervals": {
+    "stay 1": 9,
+    "stay >=2": 0,
+    "zone-move 1": 4,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 6,
+   "transfers": 32,
+   "phases": [
+    8,
+    20,
+    4
+   ],
+   "intervals": {
+    "stay 1": 10,
+    "stay >=2": 1,
+    "zone-move 1": 2,
+    "zone-move >=2": 0,
+    "storage 1": 2,
+    "storage >=2": 1
+   },
+   "idle_by": {
+    "stay": 1,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "bv_n14",
+  "zap": {
+   "stages": 13,
+   "transfers": 52,
+   "phases": [
+    4,
+    48,
+    0
+   ],
+   "intervals": {
+    "stay 1": 12,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "zac": {
+   "stages": 13,
+   "transfers": 56,
+   "phases": [
+    4,
+    48,
+    4
+   ],
+   "intervals": {
+    "stay 1": 12,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "beam": {
+   "stages": 13,
+   "transfers": 56,
+   "phases": [
+    4,
+    48,
+    4
+   ],
+   "intervals": {
+    "stay 1": 12,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "bmz": {
+   "stages": 13,
+   "transfers": 56,
+   "phases": [
+    4,
+    48,
+    4
+   ],
+   "intervals": {
+    "stay 1": 12,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "bmzh": {
+   "stages": 13,
+   "transfers": 56,
+   "phases": [
+    4,
+    48,
+    4
+   ],
+   "intervals": {
+    "stay 1": 12,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  }
+ },
+ {
+  "circuit": "cat_n35",
+  "zap": {
+   "stages": 34,
+   "transfers": 136,
+   "phases": [
+    4,
+    132,
+    0
+   ],
+   "intervals": {
+    "stay 1": 33,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "zac": {
+   "stages": 34,
+   "transfers": 140,
+   "phases": [
+    4,
+    132,
+    4
+   ],
+   "intervals": {
+    "stay 1": 33,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "beam": {
+   "stages": 34,
+   "transfers": 144,
+   "phases": [
+    4,
+    136,
+    4
+   ],
+   "intervals": {
+    "stay 1": 32,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 34,
+   "transfers": 144,
+   "phases": [
+    4,
+    136,
+    4
+   ],
+   "intervals": {
+    "stay 1": 32,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmzh": {
+   "stages": 34,
+   "transfers": 144,
+   "phases": [
+    4,
+    136,
+    4
+   ],
+   "intervals": {
+    "stay 1": 32,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  }
+ },
+ {
+  "circuit": "ghz_n30",
+  "zap": {
+   "stages": 29,
+   "transfers": 116,
+   "phases": [
+    4,
+    112,
+    0
+   ],
+   "intervals": {
+    "stay 1": 28,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "zac": {
+   "stages": 29,
+   "transfers": 120,
+   "phases": [
+    4,
+    112,
+    4
+   ],
+   "intervals": {
+    "stay 1": 28,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0
+   }
+  },
+  "beam": {
+   "stages": 29,
+   "transfers": 124,
+   "phases": [
+    4,
+    116,
+    4
+   ],
+   "intervals": {
+    "stay 1": 27,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 29,
+   "transfers": 124,
+   "phases": [
+    4,
+    116,
+    4
+   ],
+   "intervals": {
+    "stay 1": 27,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmzh": {
+   "stages": 29,
+   "transfers": 124,
+   "phases": [
+    4,
+    116,
+    4
+   ],
+   "intervals": {
+    "stay 1": 27,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  }
+ },
+ {
+  "circuit": "ising_n26",
+  "zap": {
+   "stages": 4,
+   "transfers": 81,
+   "phases": [
+    53,
+    28,
+    0
+   ],
+   "intervals": {
+    "stay 1": 62,
+    "stay >=2": 0,
+    "zone-move 1": 12,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "zone-move": 0
+   }
+  },
+  "zac": {
+   "stages": 4,
+   "transfers": 152,
+   "phases": [
+    52,
+    52,
+    48
+   ],
+   "intervals": {
+    "stay 1": 62,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 12,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 4,
+   "transfers": 152,
+   "phases": [
+    52,
+    52,
+    48
+   ],
+   "intervals": {
+    "stay 1": 62,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 12,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 4,
+   "transfers": 128,
+   "phases": [
+    52,
+    28,
+    48
+   ],
+   "intervals": {
+    "stay 1": 62,
+    "stay >=2": 0,
+    "zone-move 1": 12,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 4,
+   "transfers": 128,
+   "phases": [
+    52,
+    28,
+    48
+   ],
+   "intervals": {
+    "stay 1": 62,
+    "stay >=2": 0,
+    "zone-move 1": 12,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "stay": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "knn_n25",
+  "zap": {
+   "stages": 62,
+   "transfers": 321,
+   "phases": [
+    49,
+    272,
+    0
+   ],
+   "intervals": {
+    "stay 1": 45,
+    "stay >=2": 19,
+    "zone-move 1": 39,
+    "zone-move >=2": 9,
+    "storage 1": 0,
+    "storage >=2": 31
+   },
+   "idle_by": {
+    "zone-move": 9,
+    "stay": 22,
+    "storage": 0
+   }
+  },
+  "zac": {
+   "stages": 62,
+   "transfers": 380,
+   "phases": [
+    48,
+    328,
+    4
+   ],
+   "intervals": {
+    "stay 1": 73,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 11,
+    "storage >=2": 59
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 62,
+   "transfers": 380,
+   "phases": [
+    48,
+    328,
+    4
+   ],
+   "intervals": {
+    "stay 1": 73,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 11,
+    "storage >=2": 59
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 62,
+   "transfers": 362,
+   "phases": [
+    48,
+    310,
+    4
+   ],
+   "intervals": {
+    "stay 1": 73,
+    "stay >=2": 0,
+    "zone-move 1": 9,
+    "zone-move >=2": 0,
+    "storage 1": 2,
+    "storage >=2": 59
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 62,
+   "transfers": 358,
+   "phases": [
+    48,
+    306,
+    4
+   ],
+   "intervals": {
+    "stay 1": 51,
+    "stay >=2": 11,
+    "zone-move 1": 33,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 48
+   },
+   "idle_by": {
+    "stay": 11,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "multiplier_n15",
+  "zap": {
+   "stages": 133,
+   "transfers": 655,
+   "phases": [
+    21,
+    634,
+    0
+   ],
+   "intervals": {
+    "stay 1": 109,
+    "stay >=2": 91,
+    "zone-move 1": 133,
+    "zone-move >=2": 28,
+    "storage 1": 0,
+    "storage >=2": 68
+   },
+   "idle_by": {
+    "zone-move": 28,
+    "stay": 91,
+    "storage": 0
+   }
+  },
+  "zac": {
+   "stages": 133,
+   "transfers": 892,
+   "phases": [
+    20,
+    868,
+    4
+   ],
+   "intervals": {
+    "stay 1": 221,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 21,
+    "storage >=2": 187
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 133,
+   "transfers": 896,
+   "phases": [
+    20,
+    872,
+    4
+   ],
+   "intervals": {
+    "stay 1": 220,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 22,
+    "storage >=2": 187
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 133,
+   "transfers": 864,
+   "phases": [
+    20,
+    840,
+    4
+   ],
+   "intervals": {
+    "stay 1": 220,
+    "stay >=2": 0,
+    "zone-move 1": 16,
+    "zone-move >=2": 0,
+    "storage 1": 6,
+    "storage >=2": 187
+   },
+   "idle_by": {
+    "storage": 0,
+    "stay": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 133,
+   "transfers": 770,
+   "phases": [
+    20,
+    746,
+    4
+   ],
+   "intervals": {
+    "stay 1": 131,
+    "stay >=2": 65,
+    "zone-move 1": 111,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 122
+   },
+   "idle_by": {
+    "stay": 65,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "qaoa_n6",
+  "zap": {
+   "stages": 22,
+   "transfers": 74,
+   "phases": [
+    4,
+    70,
+    0
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 6,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 10
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "zac": {
+   "stages": 22,
+   "transfers": 88,
+   "phases": [
+    4,
+    80,
+    4
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 6,
+    "storage >=2": 10
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 22,
+   "transfers": 88,
+   "phases": [
+    4,
+    80,
+    4
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 6,
+    "storage >=2": 10
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 22,
+   "transfers": 76,
+   "phases": [
+    4,
+    68,
+    4
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 6,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 10
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 22,
+   "transfers": 76,
+   "phases": [
+    4,
+    68,
+    4
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 6,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 10
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "qft_n10",
+  "zap": {
+   "stages": 34,
+   "transfers": 140,
+   "phases": [
+    4,
+    136,
+    0
+   ],
+   "intervals": {
+    "stay 1": 127,
+    "stay >=2": 0,
+    "zone-move 1": 35,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 8
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "zac": {
+   "stages": 34,
+   "transfers": 200,
+   "phases": [
+    4,
+    192,
+    4
+   ],
+   "intervals": {
+    "stay 1": 130,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 32,
+    "storage >=2": 8
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 34,
+   "transfers": 200,
+   "phases": [
+    4,
+    192,
+    4
+   ],
+   "intervals": {
+    "stay 1": 130,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 32,
+    "storage >=2": 8
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 34,
+   "transfers": 136,
+   "phases": [
+    4,
+    128,
+    4
+   ],
+   "intervals": {
+    "stay 1": 130,
+    "stay >=2": 0,
+    "zone-move 1": 32,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 8
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 34,
+   "transfers": 136,
+   "phases": [
+    4,
+    128,
+    4
+   ],
+   "intervals": {
+    "stay 1": 130,
+    "stay >=2": 0,
+    "zone-move 1": 32,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 8
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "qnn_n15",
+  "zap": {
+   "stages": 43,
+   "transfers": 216,
+   "phases": [
+    4,
+    212,
+    0
+   ],
+   "intervals": {
+    "stay 1": 64,
+    "stay >=2": 8,
+    "zone-move 1": 31,
+    "zone-move >=2": 7,
+    "storage 1": 0,
+    "storage >=2": 21
+   },
+   "idle_by": {
+    "stay": 8,
+    "storage": 0,
+    "zone-move": 7
+   }
+  },
+  "zac": {
+   "stages": 43,
+   "transfers": 268,
+   "phases": [
+    4,
+    260,
+    4
+   ],
+   "intervals": {
+    "stay 1": 79,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 16,
+    "storage >=2": 36
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 43,
+   "transfers": 268,
+   "phases": [
+    4,
+    260,
+    4
+   ],
+   "intervals": {
+    "stay 1": 79,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 16,
+    "storage >=2": 36
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 43,
+   "transfers": 236,
+   "phases": [
+    4,
+    228,
+    4
+   ],
+   "intervals": {
+    "stay 1": 79,
+    "stay >=2": 0,
+    "zone-move 1": 16,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 36
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 43,
+   "transfers": 234,
+   "phases": [
+    4,
+    226,
+    4
+   ],
+   "intervals": {
+    "stay 1": 64,
+    "stay >=2": 8,
+    "zone-move 1": 31,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 28
+   },
+   "idle_by": {
+    "stay": 8,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "qram_n20",
+  "zap": {
+   "stages": 78,
+   "transfers": 405,
+   "phases": [
+    8,
+    397,
+    0
+   ],
+   "intervals": {
+    "stay 1": 79,
+    "stay >=2": 36,
+    "zone-move 1": 69,
+    "zone-move >=2": 19,
+    "storage 1": 0,
+    "storage >=2": 37
+   },
+   "idle_by": {
+    "stay": 36,
+    "zone-move": 19,
+    "storage": 0
+   }
+  },
+  "zac": {
+   "stages": 78,
+   "transfers": 504,
+   "phases": [
+    8,
+    492,
+    4
+   ],
+   "intervals": {
+    "stay 1": 134,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 14,
+    "storage >=2": 92
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 78,
+   "transfers": 508,
+   "phases": [
+    8,
+    496,
+    4
+   ],
+   "intervals": {
+    "stay 1": 133,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 15,
+    "storage >=2": 92
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 78,
+   "transfers": 484,
+   "phases": [
+    8,
+    472,
+    4
+   ],
+   "intervals": {
+    "stay 1": 134,
+    "stay >=2": 0,
+    "zone-move 1": 10,
+    "zone-move >=2": 0,
+    "storage 1": 4,
+    "storage >=2": 92
+   },
+   "idle_by": {
+    "stay": 0,
+    "zone-move": 0,
+    "storage": 0
+   }
+  },
+  "bmzh": {
+   "stages": 78,
+   "transfers": 450,
+   "phases": [
+    8,
+    438,
+    4
+   ],
+   "intervals": {
+    "stay 1": 82,
+    "stay >=2": 33,
+    "zone-move 1": 65,
+    "zone-move >=2": 0,
+    "storage 1": 1,
+    "storage >=2": 59
+   },
+   "idle_by": {
+    "stay": 33,
+    "zone-move": 0,
+    "storage": 0
+   }
+  }
+ },
+ {
+  "circuit": "sat_n11",
+  "zap": {
+   "stages": 204,
+   "transfers": 792,
+   "phases": [
+    4,
+    788,
+    0
+   ],
+   "intervals": {
+    "stay 1": 165,
+    "stay >=2": 61,
+    "zone-move 1": 128,
+    "zone-move >=2": 30,
+    "storage 1": 0,
+    "storage >=2": 109
+   },
+   "idle_by": {
+    "stay": 61,
+    "zone-move": 30,
+    "storage": 0
+   }
+  },
+  "zac": {
+   "stages": 204,
+   "transfers": 924,
+   "phases": [
+    4,
+    916,
+    4
+   ],
+   "intervals": {
+    "stay 1": 273,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 20,
+    "storage >=2": 200
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 204,
+   "transfers": 924,
+   "phases": [
+    4,
+    916,
+    4
+   ],
+   "intervals": {
+    "stay 1": 273,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 20,
+    "storage >=2": 200
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 204,
+   "transfers": 888,
+   "phases": [
+    4,
+    880,
+    4
+   ],
+   "intervals": {
+    "stay 1": 273,
+    "stay >=2": 0,
+    "zone-move 1": 18,
+    "zone-move >=2": 0,
+    "storage 1": 2,
+    "storage >=2": 200
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 204,
+   "transfers": 792,
+   "phases": [
+    4,
+    784,
+    4
+   ],
+   "intervals": {
+    "stay 1": 155,
+    "stay >=2": 82,
+    "zone-move 1": 138,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 118
+   },
+   "idle_by": {
+    "zone-move": 0,
+    "stay": 82,
+    "storage": 0
+   }
+  }
+ },
+ {
+  "circuit": "vqc_n15",
+  "zap": {
+   "stages": 88,
+   "transfers": 1034,
+   "phases": [
+    4,
+    1030,
+    0
+   ],
+   "intervals": {
+    "stay 1": 288,
+    "stay >=2": 124,
+    "zone-move 1": 455,
+    "zone-move >=2": 1,
+    "storage 1": 0,
+    "storage >=2": 13
+   },
+   "idle_by": {
+    "stay": 124,
+    "storage": 0,
+    "zone-move": 1
+   }
+  },
+  "zac": {
+   "stages": 88,
+   "transfers": 1812,
+   "phases": [
+    4,
+    1804,
+    4
+   ],
+   "intervals": {
+    "stay 1": 443,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 300,
+    "storage >=2": 138
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 88,
+   "transfers": 1812,
+   "phases": [
+    4,
+    1804,
+    4
+   ],
+   "intervals": {
+    "stay 1": 443,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 300,
+    "storage >=2": 138
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 88,
+   "transfers": 1214,
+   "phases": [
+    4,
+    1206,
+    4
+   ],
+   "intervals": {
+    "stay 1": 442,
+    "stay >=2": 0,
+    "zone-move 1": 301,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 138
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0,
+    "zone-move": 0
+   }
+  },
+  "bmzh": {
+   "stages": 88,
+   "transfers": 958,
+   "phases": [
+    4,
+    950,
+    4
+   ],
+   "intervals": {
+    "stay 1": 324,
+    "stay >=2": 123,
+    "zone-move 1": 419,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 15
+   },
+   "idle_by": {
+    "stay": 123,
+    "storage": 0,
+    "zone-move": 0
+   }
+  }
+ },
+ {
+  "circuit": "wstate_n27",
+  "zap": {
+   "stages": 28,
+   "transfers": 207,
+   "phases": [
+    4,
+    203,
+    0
+   ],
+   "intervals": {
+    "stay 1": 26,
+    "stay >=2": 1,
+    "zone-move 1": 49,
+    "zone-move >=2": 1,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "zone-move": 1,
+    "stay": 1
+   }
+  },
+  "zac": {
+   "stages": 28,
+   "transfers": 216,
+   "phases": [
+    4,
+    208,
+    4
+   ],
+   "intervals": {
+    "stay 1": 50,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 25,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "beam": {
+   "stages": 28,
+   "transfers": 220,
+   "phases": [
+    4,
+    212,
+    4
+   ],
+   "intervals": {
+    "stay 1": 49,
+    "stay >=2": 0,
+    "zone-move 1": 0,
+    "zone-move >=2": 0,
+    "storage 1": 26,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "storage": 0
+   }
+  },
+  "bmz": {
+   "stages": 28,
+   "transfers": 168,
+   "phases": [
+    4,
+    160,
+    4
+   ],
+   "intervals": {
+    "stay 1": 49,
+    "stay >=2": 0,
+    "zone-move 1": 26,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 2
+   },
+   "idle_by": {
+    "stay": 0,
+    "zone-move": 0,
+    "storage": 0
+   }
+  },
+  "bmzh": {
+   "stages": 28,
+   "transfers": 164,
+   "phases": [
+    4,
+    156,
+    4
+   ],
+   "intervals": {
+    "stay 1": 47,
+    "stay >=2": 2,
+    "zone-move 1": 28,
+    "zone-move >=2": 0,
+    "storage 1": 0,
+    "storage >=2": 0
+   },
+   "idle_by": {
+    "zone-move": 0,
+    "stay": 2
+   }
+  }
+ }
+]

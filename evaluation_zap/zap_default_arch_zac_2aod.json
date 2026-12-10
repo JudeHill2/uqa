@@ -1,0 +1,106 @@
+{
+  "name": "zap_default_as_zac_spec",
+  "_note": "ZAP's architecture/default.json in ZAC's spec format, shifted +24 um in x so all coordinates are >= 0 (distances unchanged). One AOD, as in ZAC's full_architecture.json.",
+  "operation_duration": {
+    "rydberg": 0.36,
+    "1qGate": 52,
+    "atom_transfer": 15
+  },
+  "operation_fidelity": {
+    "two_qubit_gate": 0.995,
+    "single_qubit_gate": 0.9997,
+    "atom_transfer": 0.999
+  },
+  "qubit_spec": {
+    "T": 1500000.0
+  },
+  "storage_zones": [
+    {
+      "zone_id": 0,
+      "slms": [
+        {
+          "id": 0,
+          "site_seperation": [
+            6,
+            6
+          ],
+          "r": 8,
+          "c": 10,
+          "location": [
+            24,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "entanglement_zones": [
+    {
+      "zone_id": 0,
+      "slms": [
+        {
+          "id": 1,
+          "site_seperation": [
+            12,
+            6
+          ],
+          "r": 8,
+          "c": 10,
+          "location": [
+            0,
+            52
+          ]
+        },
+        {
+          "id": 2,
+          "site_seperation": [
+            12,
+            6
+          ],
+          "r": 8,
+          "c": 10,
+          "location": [
+            4,
+            52
+          ]
+        }
+      ]
+    }
+  ],
+  "aods": [
+    {
+      "id": 0,
+      "site_seperation": 2,
+      "r": 100,
+      "c": 100
+    },
+    {
+      "id": 1,
+      "site_seperation": 2,
+      "r": 100,
+      "c": 100
+    }
+  ],
+  "arch_range": [
+    [
+      0,
+      0
+    ],
+    [
+      112,
+      94
+    ]
+  ],
+  "rydberg_range": [
+    [
+      [
+        0,
+        50
+      ],
+      [
+        112,
+        96
+      ]
+    ]
+  ]
+}

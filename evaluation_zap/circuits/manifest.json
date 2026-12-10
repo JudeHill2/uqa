@@ -1,0 +1,100 @@
+{
+ "adder_n4": {
+  "source": "benchmark/tqe/adder_n4.qasm",
+  "n_qubit": 4,
+  "n_1q": 21,
+  "n_2q": 10,
+  "opt_level": 3
+ },
+ "qaoa_n6": {
+  "source": "benchmark/tqe/qaoa_n6.qasm",
+  "n_qubit": 6,
+  "n_1q": 78,
+  "n_2q": 36,
+  "opt_level": 3
+ },
+ "qft_n10": {
+  "source": "benchmark/tqe/qft_n10.qasm",
+  "n_qubit": 10,
+  "n_1q": 108,
+  "n_2q": 90,
+  "opt_level": 3
+ },
+ "sat_n11": {
+  "source": "benchmark/tqe/sat_n11.qasm",
+  "n_qubit": 11,
+  "n_1q": 325,
+  "n_2q": 252,
+  "opt_level": 3
+ },
+ "bv_n14": {
+  "source": "benchmark/tqe/bv_n14.qasm",
+  "n_qubit": 14,
+  "n_1q": 29,
+  "n_2q": 13,
+  "opt_level": 3
+ },
+ "multiplier_n15": {
+  "source": "benchmark/tqe/multiplier_n15.qasm",
+  "n_qubit": 15,
+  "n_1q": 268,
+  "n_2q": 222,
+  "opt_level": 3
+ },
+ "qnn_n15": {
+  "source": "benchmark/tqe/qnn_n15.qasm",
+  "n_qubit": 15,
+  "n_1q": 121,
+  "n_2q": 73,
+  "opt_level": 3
+ },
+ "vqc_n15": {
+  "source": "benchmark/tqe/vqc_n15.qasm",
+  "n_qubit": 15,
+  "n_1q": 102,
+  "n_2q": 448,
+  "opt_level": 3
+ },
+ "qram_n20": {
+  "source": "benchmark/tqe/qram_n20.qasm",
+  "n_qubit": 20,
+  "n_1q": 165,
+  "n_2q": 130,
+  "opt_level": 3
+ },
+ "knn_n25": {
+  "source": "benchmark/tqe/knn_n25.qasm",
+  "n_qubit": 25,
+  "n_1q": 122,
+  "n_2q": 84,
+  "opt_level": 2
+ },
+ "ising_n26": {
+  "source": "benchmark/tqe/ising_n26.qasm",
+  "n_qubit": 26,
+  "n_1q": 88,
+  "n_2q": 50,
+  "opt_level": 2
+ },
+ "wstate_n27": {
+  "source": "benchmark/tqe/wstate_n27.qasm",
+  "n_qubit": 27,
+  "n_1q": 105,
+  "n_2q": 52,
+  "opt_level": 2
+ },
+ "ghz_n30": {
+  "source": "benchmark/tqe/ghz_n30.qasm",
+  "n_qubit": 30,
+  "n_1q": 59,
+  "n_2q": 29,
+  "opt_level": 2
+ },
+ "cat_n35": {
+  "source": "benchmark/tqe/cat_n35.qasm",
+  "n_qubit": 35,
+  "n_1q": 69,
+  "n_2q": 34,
+  "opt_level": 2
+ }
+}

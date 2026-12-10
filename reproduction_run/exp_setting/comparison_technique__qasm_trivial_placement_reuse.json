@@ -1,0 +1,22 @@
+{
+    "qasm_list": [
+        "benchmark/hpca/"
+    ],
+    "zac_setting": [
+        {
+            "arch_spec": "reproduction_run/hardware_spec/full_architecture.json",
+            "dependency": true,
+            "dir": "reproduction_run/result/zac/tech_eval/qasm_trivial_placement_reuse/",
+            "routing_strategy": "maximalis_sort",
+            "scheduling": "asap",
+            "trivial_placement": true,
+            "dynamic_placement": true,
+            "use_window": true,
+            "window_size": 1000,
+            "reuse": true,
+            "use_verifier": true
+        }
+    ],
+    "simulation": true,
+    "animation": false
+}

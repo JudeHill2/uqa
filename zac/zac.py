@@ -4,8 +4,7 @@ from zac.animator.animator import Animator
 from zac.router.router import Router_mixin
 from zac.verifier.verifier import Verifier_mixin
 from zac.ds.architecture import Architecture
-from scipy.sparse import csr_matrix
-from scipy.sparse.csgraph import maximum_bipartite_matching
+from zac.reuse import POLICIES as REUSE_POLICIES
 import time
 import json
 from qiskit import transpile, QuantumCircuit, qpy
@@ -30,8 +29,12 @@ class ZAC(Scheduler_mixin, Placer_mixin, Router_mixin, Verifier_mixin, Animator)
         self.l2 = False
         self.use_window = True
         self.reuse = True
+        self.reuse_policy = "zac" # one of zac.reuse.POLICIES
+        self.reuse_options = dict()
         self.resyn = True
         self.common_1q = 0
+        # no atom movement or 1Q layer during a Rydberg pulse
+        self.rydberg_barrier = False
 
     def parse_setting(self, setting: dict):
         if "name" in setting:
@@ -56,10 +59,18 @@ class ZAC(Scheduler_mixin, Placer_mixin, Router_mixin, Verifier_mixin, Animator)
             self.l2 = setting["l2"]
         if "reuse" in setting:
             self.reuse = setting["reuse"]
+        if "reuse_policy" in setting:
+            if setting["reuse_policy"] not in REUSE_POLICIES:
+                raise ValueError("unknown reuse_policy {}; expected one of {}".format(setting["reuse_policy"], list(REUSE_POLICIES)))
+            self.reuse_policy = setting["reuse_policy"]
+        if "reuse_options" in setting:
+            self.reuse_options = dict(setting["reuse_options"])
         if "scheduling" in setting:
             self.scheduling_strategy = setting["scheduling"]
         if "resyn" in setting:
             self.resyn = setting["resyn"]
+        if "rydberg_barrier" in setting:
+            self.rydberg_barrier = setting["rydberg_barrier"]
     
     def set_architecture_spec_path(self, path: str):
         self.result_json['architecture_spec_path'] = path
@@ -90,7 +101,7 @@ class ZAC(Scheduler_mixin, Placer_mixin, Router_mixin, Verifier_mixin, Animator)
         else:
             print("[INFO]           Intermediate placement strategy: return to intial mapping")
         if self.reuse:
-            print(f"[INFO]                                         : reuse aware")
+            print(f"[INFO]                                         : reuse aware (policy: {self.reuse_policy}, options: {self.reuse_options})")
         else:
             print(f"[INFO]                                         : no reuse")
 
@@ -257,57 +268,5 @@ class ZAC(Scheduler_mixin, Placer_mixin, Router_mixin, Verifier_mixin, Animator)
         """
         collect qubits that will remain in Rydberg zone between two Rydberg stages
         """
-        self.reuse_qubit = []
-        qubit_is_used = [[-1 for i in range(self.n_q)] for j in range(len(self.gate_scheduling))]
-        for gate_idx, gate in enumerate(self.gate_scheduling[0]):
-            for q in gate:
-                qubit_is_used[0][q] = gate_idx
-        
-        extra_reuse_qubit = 0
-        for i in range(1, len(self.gate_scheduling)):
-            # print("previous gate")
-            # print(self.gate_scheduling[i - 1])
-            # print("current gate")
-            # print(self.gate_scheduling[i])
-            # m_j_k = gate j can use qubit of gate k
-            self.reuse_qubit.append(set())
-            matrix = [[0 for k in range(len(self.gate_scheduling[i - 1]))] for j in range(len(self.gate_scheduling[i]))] 
-            for gate_idx, gate in enumerate(self.gate_scheduling[i]):
-                if qubit_is_used[i - 1][gate[0]] != -1 and qubit_is_used[i - 1][gate[0]] == qubit_is_used[i - 1][gate[1]]:
-                    self.reuse_qubit[-1].add(gate[0])
-                    self.reuse_qubit[-1].add(gate[1])
-                    # print("YYYYYY")
-                else:
-                    for q in gate:
-                        if qubit_is_used[i - 1][q] > -1:
-                            matrix[gate_idx][qubit_is_used[i - 1][q]] = 1
-                            extra_reuse_qubit += 1
-                for q in gate:
-                    qubit_is_used[i][q] = gate_idx
-            # print(matrix)
-            sparse_matrix = csr_matrix(matrix)
-            matching = maximum_bipartite_matching(sparse_matrix, perm_type='column')
-            for gate_idx, reuse_gate in enumerate(matching):
-                if reuse_gate == -1:
-                    continue
-                extra_reuse_qubit -= 1
-                gate = self.gate_scheduling[i][gate_idx]
-                for q in gate:
-                    if qubit_is_used[i - 1][q] == reuse_gate:
-                        self.reuse_qubit[-1].add(q)
-        #     print("cur_reuse_qubit:", extra_reuse_qubit)
-        # print("extra_reuse_qubit: ", extra_reuse_qubit)
-        assert(extra_reuse_qubit >= 0)
-        self.extra_reuse_qubit = extra_reuse_qubit
-            # print("reuse qubit")
-            # print(self.reuse_qubit[-1])
-            # input()
-        self.reuse_qubit.append(set())
-    
-
-
-
-
-            
-    
-    
+        policy = REUSE_POLICIES[self.reuse_policy]
+        self.reuse_qubit, self.extra_reuse_qubit = policy.collect_reuse_qubit(self.gate_scheduling, self.n_q)
